@@ -1,0 +1,11 @@
+[project]
+name = "hw-streaming-kafka"
+version = "0.1.0"
+description = "Потоковая классификация Java-вакансий через Kafka, Ollama и Iceberg"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "confluent-kafka>=2.12,<3",
+    "httpx>=0.28.1,<1",
+    "jsonschema[format]>=4.25,<5",
+    "pyiceberg[pyarrow,sql-sqlite]==0.10.0",
+]
