@@ -1,0 +1,3 @@
+{"time": "2026-12-12T13:11:18.880+00:00", "event": "topic_ready", "topic": "smoke_e9637f2a8efe.vacancies", "partitions": 1, "replicas": 1}
+{"time": "2026-12-12T13:11:18.881+00:00", "event": "topic_ready", "topic": "smoke_e9637f2a8efe.answers", "partitions": 1, "replicas": 1}
+{"time": "2026-12-12T13:11:19.084+00:00", "event": "table_ready", "table": "streaming_test.smoke_e9637f2a8efe"}

@@ -1,0 +1,4 @@
+%4|1797081079.352|GETPID|rdkafka#producer-1| [thrd:main]: Failed to acquire idempotence PID from broker 127.0.0.1:9092/1: Broker: Coordinator load in progress: retrying
+{"time": "2026-12-12T13:11:19.905+00:00", "event": "published", "topic": "smoke_e9637f2a8efe.vacancies", "partition": 0, "offset": 0, "vacancy_id": 107278582}
+{"time": "2026-12-12T13:11:19.909+00:00", "event": "published", "topic": "smoke_e9637f2a8efe.vacancies", "partition": 0, "offset": 1, "vacancy_id": 107158726}
+{"time": "2026-12-12T13:11:19.930+00:00", "event": "published", "topic": "smoke_e9637f2a8efe.vacancies", "partition": 0, "offset": 2, "vacancy_id": 107155256}

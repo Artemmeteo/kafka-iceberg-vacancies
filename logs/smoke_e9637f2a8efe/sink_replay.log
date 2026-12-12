@@ -1,0 +1,6 @@
+{"time": "2026-12-12T13:11:39.287+00:00", "event": "iceberg_write", "table": "streaming_test.smoke_e9637f2a8efe", "vacancy_id": 107278582, "inserted": 0}
+{"time": "2026-12-12T13:11:39.290+00:00", "event": "committed", "group": "smoke_e9637f2a8efe.sink_replay", "topic": "smoke_e9637f2a8efe.answers", "partition": 0, "offset": 0, "next_offset": 1, "vacancy_id": 107278582}
+{"time": "2026-12-12T13:11:39.304+00:00", "event": "iceberg_write", "table": "streaming_test.smoke_e9637f2a8efe", "vacancy_id": 107158726, "inserted": 0}
+{"time": "2026-12-12T13:11:39.306+00:00", "event": "committed", "group": "smoke_e9637f2a8efe.sink_replay", "topic": "smoke_e9637f2a8efe.answers", "partition": 0, "offset": 1, "next_offset": 2, "vacancy_id": 107158726}
+{"time": "2026-12-12T13:11:39.318+00:00", "event": "iceberg_write", "table": "streaming_test.smoke_e9637f2a8efe", "vacancy_id": 107155256, "inserted": 0}
+{"time": "2026-12-12T13:11:39.320+00:00", "event": "committed", "group": "smoke_e9637f2a8efe.sink_replay", "topic": "smoke_e9637f2a8efe.answers", "partition": 0, "offset": 2, "next_offset": 3, "vacancy_id": 107155256}
