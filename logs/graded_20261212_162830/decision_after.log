@@ -1,0 +1,225 @@
+{"time": "2026-12-12T13:31:23.850+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 75, "vacancy_id": 103868081}
+{"time": "2026-12-12T13:31:25.527+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 75, "vacancy_id": 103868081}
+{"time": "2026-12-12T13:31:25.545+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 75, "next_offset": 76, "vacancy_id": 103868081}
+{"time": "2026-12-12T13:31:25.546+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 76, "vacancy_id": 99174192}
+{"time": "2026-12-12T13:31:26.195+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 76, "vacancy_id": 99174192}
+{"time": "2026-12-12T13:31:26.199+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 76, "next_offset": 77, "vacancy_id": 99174192}
+{"time": "2026-12-12T13:31:26.199+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 77, "vacancy_id": 98004539}
+{"time": "2026-12-12T13:31:27.064+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 77, "vacancy_id": 98004539}
+{"time": "2026-12-12T13:31:27.074+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 77, "next_offset": 78, "vacancy_id": 98004539}
+{"time": "2026-12-12T13:31:27.076+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 78, "vacancy_id": 97140656}
+{"time": "2026-12-12T13:31:27.655+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 78, "vacancy_id": 97140656}
+{"time": "2026-12-12T13:31:27.660+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 78, "next_offset": 79, "vacancy_id": 97140656}
+{"time": "2026-12-12T13:31:27.660+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 79, "vacancy_id": 93343269}
+{"time": "2026-12-12T13:31:28.596+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 79, "vacancy_id": 93343269}
+{"time": "2026-12-12T13:31:28.614+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 79, "next_offset": 80, "vacancy_id": 93343269}
+{"time": "2026-12-12T13:31:28.615+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 80, "vacancy_id": 92547681}
+{"time": "2026-12-12T13:31:29.277+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 80, "vacancy_id": 92547681}
+{"time": "2026-12-12T13:31:29.289+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 80, "next_offset": 81, "vacancy_id": 92547681}
+{"time": "2026-12-12T13:31:29.291+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 81, "vacancy_id": 91292543}
+{"time": "2026-12-12T13:31:30.104+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 81, "vacancy_id": 91292543}
+{"time": "2026-12-12T13:31:30.110+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 81, "next_offset": 82, "vacancy_id": 91292543}
+{"time": "2026-12-12T13:31:30.111+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 82, "vacancy_id": 91292490}
+{"time": "2026-12-12T13:31:30.913+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 82, "vacancy_id": 91292490}
+{"time": "2026-12-12T13:31:30.917+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 82, "next_offset": 83, "vacancy_id": 91292490}
+{"time": "2026-12-12T13:31:30.917+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 83, "vacancy_id": 87266039}
+{"time": "2026-12-12T13:31:31.371+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 83, "vacancy_id": 87266039}
+{"time": "2026-12-12T13:31:31.377+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 83, "next_offset": 84, "vacancy_id": 87266039}
+{"time": "2026-12-12T13:31:31.378+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 84, "vacancy_id": 87220832}
+{"time": "2026-12-12T13:31:31.941+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 84, "vacancy_id": 87220832}
+{"time": "2026-12-12T13:31:31.949+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 84, "next_offset": 85, "vacancy_id": 87220832}
+{"time": "2026-12-12T13:31:31.949+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 85, "vacancy_id": 107218773}
+{"time": "2026-12-12T13:31:32.758+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 85, "vacancy_id": 107218773}
+{"time": "2026-12-12T13:31:32.766+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 85, "next_offset": 86, "vacancy_id": 107218773}
+{"time": "2026-12-12T13:31:32.767+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 86, "vacancy_id": 107218080}
+{"time": "2026-12-12T13:31:33.493+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 86, "vacancy_id": 107218080}
+{"time": "2026-12-12T13:31:33.502+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 86, "next_offset": 87, "vacancy_id": 107218080}
+{"time": "2026-12-12T13:31:33.502+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 87, "vacancy_id": 107217884}
+{"time": "2026-12-12T13:31:33.927+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 87, "vacancy_id": 107217884}
+{"time": "2026-12-12T13:31:33.936+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 87, "next_offset": 88, "vacancy_id": 107217884}
+{"time": "2026-12-12T13:31:33.936+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 88, "vacancy_id": 107217632}
+{"time": "2026-12-12T13:31:34.490+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 88, "vacancy_id": 107217632}
+{"time": "2026-12-12T13:31:34.506+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 88, "next_offset": 89, "vacancy_id": 107217632}
+{"time": "2026-12-12T13:31:34.509+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 89, "vacancy_id": 107217503}
+{"time": "2026-12-12T13:31:35.127+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 89, "vacancy_id": 107217503}
+{"time": "2026-12-12T13:31:35.156+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 89, "next_offset": 90, "vacancy_id": 107217503}
+{"time": "2026-12-12T13:31:35.157+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 90, "vacancy_id": 107216678}
+{"time": "2026-12-12T13:31:35.794+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 90, "vacancy_id": 107216678}
+{"time": "2026-12-12T13:31:35.822+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 90, "next_offset": 91, "vacancy_id": 107216678}
+{"time": "2026-12-12T13:31:35.828+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 91, "vacancy_id": 107216485}
+{"time": "2026-12-12T13:31:36.800+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 91, "vacancy_id": 107216485}
+{"time": "2026-12-12T13:31:36.831+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 91, "next_offset": 92, "vacancy_id": 107216485}
+{"time": "2026-12-12T13:31:36.836+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 92, "vacancy_id": 107215476}
+{"time": "2026-12-12T13:31:39.227+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 92, "vacancy_id": 107215476}
+{"time": "2026-12-12T13:31:39.233+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 92, "next_offset": 93, "vacancy_id": 107215476}
+{"time": "2026-12-12T13:31:39.233+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 93, "vacancy_id": 107214195}
+{"time": "2026-12-12T13:31:39.686+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 93, "vacancy_id": 107214195}
+{"time": "2026-12-12T13:31:39.693+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 93, "next_offset": 94, "vacancy_id": 107214195}
+{"time": "2026-12-12T13:31:39.693+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 94, "vacancy_id": 107213444}
+{"time": "2026-12-12T13:31:40.167+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 94, "vacancy_id": 107213444}
+{"time": "2026-12-12T13:31:40.185+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 94, "next_offset": 95, "vacancy_id": 107213444}
+{"time": "2026-12-12T13:31:40.186+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 95, "vacancy_id": 107212832}
+{"time": "2026-12-12T13:31:40.691+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 95, "vacancy_id": 107212832}
+{"time": "2026-12-12T13:31:40.701+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 95, "next_offset": 96, "vacancy_id": 107212832}
+{"time": "2026-12-12T13:31:40.701+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 96, "vacancy_id": 107211474}
+{"time": "2026-12-12T13:31:41.146+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 96, "vacancy_id": 107211474}
+{"time": "2026-12-12T13:31:41.149+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 96, "next_offset": 97, "vacancy_id": 107211474}
+{"time": "2026-12-12T13:31:41.150+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 97, "vacancy_id": 107210534}
+{"time": "2026-12-12T13:31:41.665+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 97, "vacancy_id": 107210534}
+{"time": "2026-12-12T13:31:41.676+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 97, "next_offset": 98, "vacancy_id": 107210534}
+{"time": "2026-12-12T13:31:41.676+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 98, "vacancy_id": 107207472}
+{"time": "2026-12-12T13:31:42.851+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 98, "vacancy_id": 107207472}
+{"time": "2026-12-12T13:31:42.857+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 98, "next_offset": 99, "vacancy_id": 107207472}
+{"time": "2026-12-12T13:31:42.859+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 99, "vacancy_id": 107207423}
+{"time": "2026-12-12T13:31:43.413+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 99, "vacancy_id": 107207423}
+{"time": "2026-12-12T13:31:43.429+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 99, "next_offset": 100, "vacancy_id": 107207423}
+{"time": "2026-12-12T13:31:43.431+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 100, "vacancy_id": 107206606}
+{"time": "2026-12-12T13:31:44.300+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 100, "vacancy_id": 107206606}
+{"time": "2026-12-12T13:31:44.337+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 100, "next_offset": 101, "vacancy_id": 107206606}
+{"time": "2026-12-12T13:31:44.338+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 101, "vacancy_id": 107205435}
+{"time": "2026-12-12T13:31:44.876+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 101, "vacancy_id": 107205435}
+{"time": "2026-12-12T13:31:44.898+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 101, "next_offset": 102, "vacancy_id": 107205435}
+{"time": "2026-12-12T13:31:44.898+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 102, "vacancy_id": 107204019}
+{"time": "2026-12-12T13:31:45.370+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 102, "vacancy_id": 107204019}
+{"time": "2026-12-12T13:31:45.375+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 102, "next_offset": 103, "vacancy_id": 107204019}
+{"time": "2026-12-12T13:31:45.377+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 103, "vacancy_id": 107203304}
+{"time": "2026-12-12T13:31:46.116+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 103, "vacancy_id": 107203304}
+{"time": "2026-12-12T13:31:46.121+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 103, "next_offset": 104, "vacancy_id": 107203304}
+{"time": "2026-12-12T13:31:46.122+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 104, "vacancy_id": 107203177}
+{"time": "2026-12-12T13:31:46.720+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 104, "vacancy_id": 107203177}
+{"time": "2026-12-12T13:31:46.736+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 104, "next_offset": 105, "vacancy_id": 107203177}
+{"time": "2026-12-12T13:31:46.737+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 105, "vacancy_id": 107200533}
+{"time": "2026-12-12T13:31:47.527+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 105, "vacancy_id": 107200533}
+{"time": "2026-12-12T13:31:47.546+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 105, "next_offset": 106, "vacancy_id": 107200533}
+{"time": "2026-12-12T13:31:47.547+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 106, "vacancy_id": 107198773}
+{"time": "2026-12-12T13:31:48.259+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 106, "vacancy_id": 107198773}
+{"time": "2026-12-12T13:31:48.270+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 106, "next_offset": 107, "vacancy_id": 107198773}
+{"time": "2026-12-12T13:31:48.271+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 107, "vacancy_id": 107197790}
+{"time": "2026-12-12T13:31:48.962+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 107, "vacancy_id": 107197790}
+{"time": "2026-12-12T13:31:48.977+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 107, "next_offset": 108, "vacancy_id": 107197790}
+{"time": "2026-12-12T13:31:48.979+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 108, "vacancy_id": 107195347}
+{"time": "2026-12-12T13:31:49.518+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 108, "vacancy_id": 107195347}
+{"time": "2026-12-12T13:31:49.545+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 108, "next_offset": 109, "vacancy_id": 107195347}
+{"time": "2026-12-12T13:31:49.548+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 109, "vacancy_id": 107195286}
+{"time": "2026-12-12T13:31:50.009+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 109, "vacancy_id": 107195286}
+{"time": "2026-12-12T13:31:50.059+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 109, "next_offset": 110, "vacancy_id": 107195286}
+{"time": "2026-12-12T13:31:50.060+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 110, "vacancy_id": 107194114}
+{"time": "2026-12-12T13:31:50.862+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 110, "vacancy_id": 107194114}
+{"time": "2026-12-12T13:31:50.867+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 110, "next_offset": 111, "vacancy_id": 107194114}
+{"time": "2026-12-12T13:31:50.868+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 111, "vacancy_id": 107193475}
+{"time": "2026-12-12T13:31:51.755+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 111, "vacancy_id": 107193475}
+{"time": "2026-12-12T13:31:51.769+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 111, "next_offset": 112, "vacancy_id": 107193475}
+{"time": "2026-12-12T13:31:51.771+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 112, "vacancy_id": 107191127}
+{"time": "2026-12-12T13:31:52.567+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 112, "vacancy_id": 107191127}
+{"time": "2026-12-12T13:31:52.575+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 112, "next_offset": 113, "vacancy_id": 107191127}
+{"time": "2026-12-12T13:31:52.575+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 113, "vacancy_id": 107188312}
+{"time": "2026-12-12T13:31:53.066+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 113, "vacancy_id": 107188312}
+{"time": "2026-12-12T13:31:53.070+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 113, "next_offset": 114, "vacancy_id": 107188312}
+{"time": "2026-12-12T13:31:53.071+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 114, "vacancy_id": 107187963}
+{"time": "2026-12-12T13:31:53.759+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 114, "vacancy_id": 107187963}
+{"time": "2026-12-12T13:31:53.775+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 114, "next_offset": 115, "vacancy_id": 107187963}
+{"time": "2026-12-12T13:31:53.775+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 115, "vacancy_id": 107186481}
+{"time": "2026-12-12T13:31:54.336+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 115, "vacancy_id": 107186481}
+{"time": "2026-12-12T13:31:54.347+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 115, "next_offset": 116, "vacancy_id": 107186481}
+{"time": "2026-12-12T13:31:54.348+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 116, "vacancy_id": 107184739}
+{"time": "2026-12-12T13:31:54.767+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 116, "vacancy_id": 107184739}
+{"time": "2026-12-12T13:31:54.787+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 116, "next_offset": 117, "vacancy_id": 107184739}
+{"time": "2026-12-12T13:31:54.787+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 117, "vacancy_id": 107184559}
+{"time": "2026-12-12T13:31:55.455+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 117, "vacancy_id": 107184559}
+{"time": "2026-12-12T13:31:55.461+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 117, "next_offset": 118, "vacancy_id": 107184559}
+{"time": "2026-12-12T13:31:55.463+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 118, "vacancy_id": 107183249}
+{"time": "2026-12-12T13:31:55.934+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 118, "vacancy_id": 107183249}
+{"time": "2026-12-12T13:31:55.945+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 118, "next_offset": 119, "vacancy_id": 107183249}
+{"time": "2026-12-12T13:31:55.946+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 119, "vacancy_id": 107183106}
+{"time": "2026-12-12T13:31:56.529+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 119, "vacancy_id": 107183106}
+{"time": "2026-12-12T13:31:56.539+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 119, "next_offset": 120, "vacancy_id": 107183106}
+{"time": "2026-12-12T13:31:56.539+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 120, "vacancy_id": 107180265}
+{"time": "2026-12-12T13:31:57.183+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 120, "vacancy_id": 107180265}
+{"time": "2026-12-12T13:31:57.187+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 120, "next_offset": 121, "vacancy_id": 107180265}
+{"time": "2026-12-12T13:31:57.188+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 121, "vacancy_id": 107179918}
+{"time": "2026-12-12T13:31:57.999+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 121, "vacancy_id": 107179918}
+{"time": "2026-12-12T13:31:58.020+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 121, "next_offset": 122, "vacancy_id": 107179918}
+{"time": "2026-12-12T13:31:58.020+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 122, "vacancy_id": 107179725}
+{"time": "2026-12-12T13:31:58.750+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 122, "vacancy_id": 107179725}
+{"time": "2026-12-12T13:31:58.779+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 122, "next_offset": 123, "vacancy_id": 107179725}
+{"time": "2026-12-12T13:31:58.780+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 123, "vacancy_id": 107178219}
+{"time": "2026-12-12T13:31:59.351+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 123, "vacancy_id": 107178219}
+{"time": "2026-12-12T13:31:59.356+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 123, "next_offset": 124, "vacancy_id": 107178219}
+{"time": "2026-12-12T13:31:59.357+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 124, "vacancy_id": 107177710}
+{"time": "2026-12-12T13:31:59.995+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 124, "vacancy_id": 107177710}
+{"time": "2026-12-12T13:32:00.000+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 124, "next_offset": 125, "vacancy_id": 107177710}
+{"time": "2026-12-12T13:32:00.000+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 125, "vacancy_id": 107176281}
+{"time": "2026-12-12T13:32:00.694+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 125, "vacancy_id": 107176281}
+{"time": "2026-12-12T13:32:00.700+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 125, "next_offset": 126, "vacancy_id": 107176281}
+{"time": "2026-12-12T13:32:00.700+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 126, "vacancy_id": 107165452}
+{"time": "2026-12-12T13:32:01.311+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 126, "vacancy_id": 107165452}
+{"time": "2026-12-12T13:32:01.313+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 126, "next_offset": 127, "vacancy_id": 107165452}
+{"time": "2026-12-12T13:32:01.313+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 127, "vacancy_id": 106994443}
+{"time": "2026-12-12T13:32:01.826+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 127, "vacancy_id": 106994443}
+{"time": "2026-12-12T13:32:01.829+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 127, "next_offset": 128, "vacancy_id": 106994443}
+{"time": "2026-12-12T13:32:01.829+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 128, "vacancy_id": 106969321}
+{"time": "2026-12-12T13:32:02.327+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 128, "vacancy_id": 106969321}
+{"time": "2026-12-12T13:32:02.337+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 128, "next_offset": 129, "vacancy_id": 106969321}
+{"time": "2026-12-12T13:32:02.338+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 129, "vacancy_id": 106950997}
+{"time": "2026-12-12T13:32:03.015+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 129, "vacancy_id": 106950997}
+{"time": "2026-12-12T13:32:03.018+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 129, "next_offset": 130, "vacancy_id": 106950997}
+{"time": "2026-12-12T13:32:03.018+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 130, "vacancy_id": 106924379}
+{"time": "2026-12-12T13:32:03.602+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 130, "vacancy_id": 106924379}
+{"time": "2026-12-12T13:32:03.603+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 130, "next_offset": 131, "vacancy_id": 106924379}
+{"time": "2026-12-12T13:32:03.604+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 131, "vacancy_id": 106923382}
+{"time": "2026-12-12T13:32:04.080+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 131, "vacancy_id": 106923382}
+{"time": "2026-12-12T13:32:04.085+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 131, "next_offset": 132, "vacancy_id": 106923382}
+{"time": "2026-12-12T13:32:04.085+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 132, "vacancy_id": 106902636}
+{"time": "2026-12-12T13:32:04.595+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 132, "vacancy_id": 106902636}
+{"time": "2026-12-12T13:32:04.598+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 132, "next_offset": 133, "vacancy_id": 106902636}
+{"time": "2026-12-12T13:32:04.598+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 133, "vacancy_id": 106900983}
+{"time": "2026-12-12T13:32:05.279+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 133, "vacancy_id": 106900983}
+{"time": "2026-12-12T13:32:05.281+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 133, "next_offset": 134, "vacancy_id": 106900983}
+{"time": "2026-12-12T13:32:05.281+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 134, "vacancy_id": 106899397}
+{"time": "2026-12-12T13:32:05.897+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 134, "vacancy_id": 106899397}
+{"time": "2026-12-12T13:32:05.900+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 134, "next_offset": 135, "vacancy_id": 106899397}
+{"time": "2026-12-12T13:32:05.900+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 135, "vacancy_id": 106887159}
+{"time": "2026-12-12T13:32:06.424+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 135, "vacancy_id": 106887159}
+{"time": "2026-12-12T13:32:06.427+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 135, "next_offset": 136, "vacancy_id": 106887159}
+{"time": "2026-12-12T13:32:06.427+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 136, "vacancy_id": 106877656}
+{"time": "2026-12-12T13:32:07.094+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 136, "vacancy_id": 106877656}
+{"time": "2026-12-12T13:32:07.096+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 136, "next_offset": 137, "vacancy_id": 106877656}
+{"time": "2026-12-12T13:32:07.096+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 137, "vacancy_id": 106876818}
+{"time": "2026-12-12T13:32:07.586+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 137, "vacancy_id": 106876818}
+{"time": "2026-12-12T13:32:07.590+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 137, "next_offset": 138, "vacancy_id": 106876818}
+{"time": "2026-12-12T13:32:07.591+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 138, "vacancy_id": 106824956}
+{"time": "2026-12-12T13:32:07.926+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 138, "vacancy_id": 106824956}
+{"time": "2026-12-12T13:32:07.931+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 138, "next_offset": 139, "vacancy_id": 106824956}
+{"time": "2026-12-12T13:32:07.931+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 139, "vacancy_id": 106732794}
+{"time": "2026-12-12T13:32:08.774+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 139, "vacancy_id": 106732794}
+{"time": "2026-12-12T13:32:08.780+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 139, "next_offset": 140, "vacancy_id": 106732794}
+{"time": "2026-12-12T13:32:08.780+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 140, "vacancy_id": 106729594}
+{"time": "2026-12-12T13:32:09.656+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 140, "vacancy_id": 106729594}
+{"time": "2026-12-12T13:32:09.659+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 140, "next_offset": 141, "vacancy_id": 106729594}
+{"time": "2026-12-12T13:32:09.659+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 141, "vacancy_id": 106726541}
+{"time": "2026-12-12T13:32:10.188+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 141, "vacancy_id": 106726541}
+{"time": "2026-12-12T13:32:10.194+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 141, "next_offset": 142, "vacancy_id": 106726541}
+{"time": "2026-12-12T13:32:10.195+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 142, "vacancy_id": 106707431}
+{"time": "2026-12-12T13:32:10.496+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 142, "vacancy_id": 106707431}
+{"time": "2026-12-12T13:32:10.499+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 142, "next_offset": 143, "vacancy_id": 106707431}
+{"time": "2026-12-12T13:32:10.499+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 143, "vacancy_id": 106693588}
+{"time": "2026-12-12T13:32:11.109+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 143, "vacancy_id": 106693588}
+{"time": "2026-12-12T13:32:11.112+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 143, "next_offset": 144, "vacancy_id": 106693588}
+{"time": "2026-12-12T13:32:11.113+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 144, "vacancy_id": 106678174}
+{"time": "2026-12-12T13:32:11.615+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 144, "vacancy_id": 106678174}
+{"time": "2026-12-12T13:32:11.618+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 144, "next_offset": 145, "vacancy_id": 106678174}
+{"time": "2026-12-12T13:32:11.619+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 145, "vacancy_id": 106444244}
+{"time": "2026-12-12T13:32:12.126+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 145, "vacancy_id": 106444244}
+{"time": "2026-12-12T13:32:12.129+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 145, "next_offset": 146, "vacancy_id": 106444244}
+{"time": "2026-12-12T13:32:12.129+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 146, "vacancy_id": 106436083}
+{"time": "2026-12-12T13:32:12.610+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 146, "vacancy_id": 106436083}
+{"time": "2026-12-12T13:32:12.615+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 146, "next_offset": 147, "vacancy_id": 106436083}
+{"time": "2026-12-12T13:32:12.615+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 147, "vacancy_id": 106418355}
+{"time": "2026-12-12T13:32:13.217+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 147, "vacancy_id": 106418355}
+{"time": "2026-12-12T13:32:13.221+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 147, "next_offset": 148, "vacancy_id": 106418355}
+{"time": "2026-12-12T13:32:13.222+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 148, "vacancy_id": 106198626}
+{"time": "2026-12-12T13:32:13.892+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 148, "vacancy_id": 106198626}
+{"time": "2026-12-12T13:32:13.894+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 148, "next_offset": 149, "vacancy_id": 106198626}
+{"time": "2026-12-12T13:32:13.896+00:00", "event": "received", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 149, "vacancy_id": 106189389}
+{"time": "2026-12-12T13:32:14.387+00:00", "event": "published", "topic": "answers", "partition": 0, "offset": 149, "vacancy_id": 106189389}
+{"time": "2026-12-12T13:32:14.391+00:00", "event": "committed", "group": "vacancies-decision", "topic": "vacancies", "partition": 0, "offset": 149, "next_offset": 150, "vacancy_id": 106189389}

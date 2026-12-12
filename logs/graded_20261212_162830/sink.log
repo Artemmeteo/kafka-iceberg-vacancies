@@ -1,0 +1,451 @@
+{"time": "2026-12-12T13:28:36.741+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 0, "vacancy_id": 107278582}
+{"time": "2026-12-12T13:28:36.967+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107278582, "inserted": 1}
+{"time": "2026-12-12T13:28:36.969+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 0, "next_offset": 1, "vacancy_id": 107278582}
+{"time": "2026-12-12T13:28:37.202+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 1, "vacancy_id": 107158726}
+{"time": "2026-12-12T13:28:37.313+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107158726, "inserted": 1}
+{"time": "2026-12-12T13:28:37.315+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 1, "next_offset": 2, "vacancy_id": 107158726}
+{"time": "2026-12-12T13:28:37.911+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 2, "vacancy_id": 107155256}
+{"time": "2026-12-12T13:28:38.069+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107155256, "inserted": 1}
+{"time": "2026-12-12T13:28:38.072+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 2, "next_offset": 3, "vacancy_id": 107155256}
+{"time": "2026-12-12T13:28:38.417+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 3, "vacancy_id": 107149316}
+{"time": "2026-12-12T13:28:38.535+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107149316, "inserted": 1}
+{"time": "2026-12-12T13:28:38.537+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 3, "next_offset": 4, "vacancy_id": 107149316}
+{"time": "2026-12-12T13:28:39.091+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 4, "vacancy_id": 107136034}
+{"time": "2026-12-12T13:28:39.214+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107136034, "inserted": 1}
+{"time": "2026-12-12T13:28:39.216+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 4, "next_offset": 5, "vacancy_id": 107136034}
+{"time": "2026-12-12T13:28:39.855+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 5, "vacancy_id": 107135916}
+{"time": "2026-12-12T13:28:39.982+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107135916, "inserted": 1}
+{"time": "2026-12-12T13:28:39.984+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 5, "next_offset": 6, "vacancy_id": 107135916}
+{"time": "2026-12-12T13:28:40.372+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 6, "vacancy_id": 107132521}
+{"time": "2026-12-12T13:28:40.480+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107132521, "inserted": 1}
+{"time": "2026-12-12T13:28:40.481+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 6, "next_offset": 7, "vacancy_id": 107132521}
+{"time": "2026-12-12T13:28:40.915+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 7, "vacancy_id": 107105731}
+{"time": "2026-12-12T13:28:41.025+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107105731, "inserted": 1}
+{"time": "2026-12-12T13:28:41.027+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 7, "next_offset": 8, "vacancy_id": 107105731}
+{"time": "2026-12-12T13:28:41.493+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 8, "vacancy_id": 107098048}
+{"time": "2026-12-12T13:28:41.663+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107098048, "inserted": 1}
+{"time": "2026-12-12T13:28:41.665+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 8, "next_offset": 9, "vacancy_id": 107098048}
+{"time": "2026-12-12T13:28:42.149+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 9, "vacancy_id": 106941203}
+{"time": "2026-12-12T13:28:42.266+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106941203, "inserted": 1}
+{"time": "2026-12-12T13:28:42.268+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 9, "next_offset": 10, "vacancy_id": 106941203}
+{"time": "2026-12-12T13:28:42.752+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 10, "vacancy_id": 106819905}
+{"time": "2026-12-12T13:28:42.906+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106819905, "inserted": 1}
+{"time": "2026-12-12T13:28:42.909+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 10, "next_offset": 11, "vacancy_id": 106819905}
+{"time": "2026-12-12T13:28:43.428+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 11, "vacancy_id": 106817851}
+{"time": "2026-12-12T13:28:43.622+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106817851, "inserted": 1}
+{"time": "2026-12-12T13:28:43.626+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 11, "next_offset": 12, "vacancy_id": 106817851}
+{"time": "2026-12-12T13:28:43.765+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 12, "vacancy_id": 106666895}
+{"time": "2026-12-12T13:28:43.919+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106666895, "inserted": 1}
+{"time": "2026-12-12T13:28:43.924+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 12, "next_offset": 13, "vacancy_id": 106666895}
+{"time": "2026-12-12T13:28:44.238+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 13, "vacancy_id": 106635125}
+{"time": "2026-12-12T13:28:44.360+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106635125, "inserted": 1}
+{"time": "2026-12-12T13:28:44.361+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 13, "next_offset": 14, "vacancy_id": 106635125}
+{"time": "2026-12-12T13:28:45.080+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 14, "vacancy_id": 106618550}
+{"time": "2026-12-12T13:28:45.216+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106618550, "inserted": 1}
+{"time": "2026-12-12T13:28:45.218+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 14, "next_offset": 15, "vacancy_id": 106618550}
+{"time": "2026-12-12T13:28:45.616+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 15, "vacancy_id": 106609844}
+{"time": "2026-12-12T13:28:45.753+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106609844, "inserted": 1}
+{"time": "2026-12-12T13:28:45.755+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 15, "next_offset": 16, "vacancy_id": 106609844}
+{"time": "2026-12-12T13:28:46.592+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 16, "vacancy_id": 106578505}
+{"time": "2026-12-12T13:28:46.727+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106578505, "inserted": 1}
+{"time": "2026-12-12T13:28:46.729+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 16, "next_offset": 17, "vacancy_id": 106578505}
+{"time": "2026-12-12T13:28:47.149+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 17, "vacancy_id": 106557880}
+{"time": "2026-12-12T13:28:47.316+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106557880, "inserted": 1}
+{"time": "2026-12-12T13:28:47.318+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 17, "next_offset": 18, "vacancy_id": 106557880}
+{"time": "2026-12-12T13:28:47.949+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 18, "vacancy_id": 106552857}
+{"time": "2026-12-12T13:28:48.164+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106552857, "inserted": 1}
+{"time": "2026-12-12T13:28:48.167+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 18, "next_offset": 19, "vacancy_id": 106552857}
+{"time": "2026-12-12T13:28:48.491+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 19, "vacancy_id": 106550786}
+{"time": "2026-12-12T13:28:48.629+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106550786, "inserted": 1}
+{"time": "2026-12-12T13:28:48.632+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 19, "next_offset": 20, "vacancy_id": 106550786}
+{"time": "2026-12-12T13:28:49.087+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 20, "vacancy_id": 106547267}
+{"time": "2026-12-12T13:28:49.238+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106547267, "inserted": 1}
+{"time": "2026-12-12T13:28:49.240+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 20, "next_offset": 21, "vacancy_id": 106547267}
+{"time": "2026-12-12T13:28:49.407+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 21, "vacancy_id": 106535646}
+{"time": "2026-12-12T13:28:49.556+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106535646, "inserted": 1}
+{"time": "2026-12-12T13:28:49.558+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 21, "next_offset": 22, "vacancy_id": 106535646}
+{"time": "2026-12-12T13:28:49.937+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 22, "vacancy_id": 106410764}
+{"time": "2026-12-12T13:28:50.064+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106410764, "inserted": 1}
+{"time": "2026-12-12T13:28:50.067+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 22, "next_offset": 23, "vacancy_id": 106410764}
+{"time": "2026-12-12T13:28:50.609+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 23, "vacancy_id": 106396548}
+{"time": "2026-12-12T13:28:50.746+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106396548, "inserted": 1}
+{"time": "2026-12-12T13:28:50.748+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 23, "next_offset": 24, "vacancy_id": 106396548}
+{"time": "2026-12-12T13:28:51.294+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 24, "vacancy_id": 106387648}
+{"time": "2026-12-12T13:28:51.463+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106387648, "inserted": 1}
+{"time": "2026-12-12T13:28:51.464+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 24, "next_offset": 25, "vacancy_id": 106387648}
+{"time": "2026-12-12T13:28:51.716+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 25, "vacancy_id": 106126383}
+{"time": "2026-12-12T13:28:51.866+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106126383, "inserted": 1}
+{"time": "2026-12-12T13:28:51.868+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 25, "next_offset": 26, "vacancy_id": 106126383}
+{"time": "2026-12-12T13:28:52.296+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 26, "vacancy_id": 106125986}
+{"time": "2026-12-12T13:28:52.427+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106125986, "inserted": 1}
+{"time": "2026-12-12T13:28:52.428+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 26, "next_offset": 27, "vacancy_id": 106125986}
+{"time": "2026-12-12T13:28:53.066+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 27, "vacancy_id": 106121883}
+{"time": "2026-12-12T13:28:53.210+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106121883, "inserted": 1}
+{"time": "2026-12-12T13:28:53.212+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 27, "next_offset": 28, "vacancy_id": 106121883}
+{"time": "2026-12-12T13:28:53.388+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 28, "vacancy_id": 106112199}
+{"time": "2026-12-12T13:28:53.518+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106112199, "inserted": 1}
+{"time": "2026-12-12T13:28:53.542+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 28, "next_offset": 29, "vacancy_id": 106112199}
+{"time": "2026-12-12T13:28:54.013+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 29, "vacancy_id": 106108113}
+{"time": "2026-12-12T13:28:54.140+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106108113, "inserted": 1}
+{"time": "2026-12-12T13:28:54.143+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 29, "next_offset": 30, "vacancy_id": 106108113}
+{"time": "2026-12-12T13:28:54.743+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 30, "vacancy_id": 106104222}
+{"time": "2026-12-12T13:28:54.923+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106104222, "inserted": 1}
+{"time": "2026-12-12T13:28:54.925+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 30, "next_offset": 31, "vacancy_id": 106104222}
+{"time": "2026-12-12T13:28:55.111+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 31, "vacancy_id": 106096408}
+{"time": "2026-12-12T13:28:55.303+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106096408, "inserted": 1}
+{"time": "2026-12-12T13:28:55.304+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 31, "next_offset": 32, "vacancy_id": 106096408}
+{"time": "2026-12-12T13:28:55.854+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 32, "vacancy_id": 106090058}
+{"time": "2026-12-12T13:28:55.991+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106090058, "inserted": 1}
+{"time": "2026-12-12T13:28:55.993+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 32, "next_offset": 33, "vacancy_id": 106090058}
+{"time": "2026-12-12T13:28:56.374+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 33, "vacancy_id": 105877979}
+{"time": "2026-12-12T13:28:56.503+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105877979, "inserted": 1}
+{"time": "2026-12-12T13:28:56.506+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 33, "next_offset": 34, "vacancy_id": 105877979}
+{"time": "2026-12-12T13:28:56.880+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 34, "vacancy_id": 105841505}
+{"time": "2026-12-12T13:28:57.095+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105841505, "inserted": 1}
+{"time": "2026-12-12T13:28:57.097+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 34, "next_offset": 35, "vacancy_id": 105841505}
+{"time": "2026-12-12T13:28:57.327+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 35, "vacancy_id": 105338864}
+{"time": "2026-12-12T13:28:57.545+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105338864, "inserted": 1}
+{"time": "2026-12-12T13:28:57.548+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 35, "next_offset": 36, "vacancy_id": 105338864}
+{"time": "2026-12-12T13:28:57.794+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 36, "vacancy_id": 105269322}
+{"time": "2026-12-12T13:28:57.936+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105269322, "inserted": 1}
+{"time": "2026-12-12T13:28:57.940+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 36, "next_offset": 37, "vacancy_id": 105269322}
+{"time": "2026-12-12T13:28:58.301+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 37, "vacancy_id": 104988043}
+{"time": "2026-12-12T13:28:58.485+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 104988043, "inserted": 1}
+{"time": "2026-12-12T13:28:58.487+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 37, "next_offset": 38, "vacancy_id": 104988043}
+{"time": "2026-12-12T13:28:58.674+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 38, "vacancy_id": 104956086}
+{"time": "2026-12-12T13:28:58.878+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 104956086, "inserted": 1}
+{"time": "2026-12-12T13:28:58.881+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 38, "next_offset": 39, "vacancy_id": 104956086}
+{"time": "2026-12-12T13:28:59.279+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 39, "vacancy_id": 102924021}
+{"time": "2026-12-12T13:28:59.456+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 102924021, "inserted": 1}
+{"time": "2026-12-12T13:28:59.459+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 39, "next_offset": 40, "vacancy_id": 102924021}
+{"time": "2026-12-12T13:28:59.901+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 40, "vacancy_id": 102030018}
+{"time": "2026-12-12T13:29:00.073+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 102030018, "inserted": 1}
+{"time": "2026-12-12T13:29:00.075+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 40, "next_offset": 41, "vacancy_id": 102030018}
+{"time": "2026-12-12T13:29:00.155+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 41, "vacancy_id": 98683057}
+{"time": "2026-12-12T13:29:00.301+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 98683057, "inserted": 1}
+{"time": "2026-12-12T13:29:00.303+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 41, "next_offset": 42, "vacancy_id": 98683057}
+{"time": "2026-12-12T13:29:00.636+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 42, "vacancy_id": 98673132}
+{"time": "2026-12-12T13:29:00.783+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 98673132, "inserted": 1}
+{"time": "2026-12-12T13:29:00.786+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 42, "next_offset": 43, "vacancy_id": 98673132}
+{"time": "2026-12-12T13:29:01.161+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 43, "vacancy_id": 97675912}
+{"time": "2026-12-12T13:29:01.297+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 97675912, "inserted": 1}
+{"time": "2026-12-12T13:29:01.299+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 43, "next_offset": 44, "vacancy_id": 97675912}
+{"time": "2026-12-12T13:29:01.657+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 44, "vacancy_id": 85862960}
+{"time": "2026-12-12T13:29:01.805+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 85862960, "inserted": 1}
+{"time": "2026-12-12T13:29:01.807+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 44, "next_offset": 45, "vacancy_id": 85862960}
+{"time": "2026-12-12T13:29:02.246+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 45, "vacancy_id": 82863865}
+{"time": "2026-12-12T13:29:02.376+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 82863865, "inserted": 1}
+{"time": "2026-12-12T13:29:02.379+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 45, "next_offset": 46, "vacancy_id": 82863865}
+{"time": "2026-12-12T13:29:02.820+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 46, "vacancy_id": 107269800}
+{"time": "2026-12-12T13:29:02.969+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107269800, "inserted": 1}
+{"time": "2026-12-12T13:29:02.971+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 46, "next_offset": 47, "vacancy_id": 107269800}
+{"time": "2026-12-12T13:29:03.256+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 47, "vacancy_id": 107269489}
+{"time": "2026-12-12T13:29:03.419+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107269489, "inserted": 1}
+{"time": "2026-12-12T13:29:03.421+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 47, "next_offset": 48, "vacancy_id": 107269489}
+{"time": "2026-12-12T13:29:03.707+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 48, "vacancy_id": 107269422}
+{"time": "2026-12-12T13:29:03.858+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107269422, "inserted": 1}
+{"time": "2026-12-12T13:29:03.859+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 48, "next_offset": 49, "vacancy_id": 107269422}
+{"time": "2026-12-12T13:29:04.151+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 49, "vacancy_id": 107269378}
+{"time": "2026-12-12T13:29:04.324+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107269378, "inserted": 1}
+{"time": "2026-12-12T13:29:04.326+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 49, "next_offset": 50, "vacancy_id": 107269378}
+{"time": "2026-12-12T13:29:04.727+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 50, "vacancy_id": 107263542}
+{"time": "2026-12-12T13:29:04.887+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107263542, "inserted": 1}
+{"time": "2026-12-12T13:29:04.889+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 50, "next_offset": 51, "vacancy_id": 107263542}
+{"time": "2026-12-12T13:29:05.460+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 51, "vacancy_id": 107262505}
+{"time": "2026-12-12T13:29:05.639+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107262505, "inserted": 1}
+{"time": "2026-12-12T13:29:05.641+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 51, "next_offset": 52, "vacancy_id": 107262505}
+{"time": "2026-12-12T13:29:06.109+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 52, "vacancy_id": 107262209}
+{"time": "2026-12-12T13:29:06.262+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107262209, "inserted": 1}
+{"time": "2026-12-12T13:29:06.264+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 52, "next_offset": 53, "vacancy_id": 107262209}
+{"time": "2026-12-12T13:29:06.986+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 53, "vacancy_id": 107256703}
+{"time": "2026-12-12T13:29:07.163+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107256703, "inserted": 1}
+{"time": "2026-12-12T13:29:07.165+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 53, "next_offset": 54, "vacancy_id": 107256703}
+{"time": "2026-12-12T13:29:07.551+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 54, "vacancy_id": 107246452}
+{"time": "2026-12-12T13:29:07.793+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107246452, "inserted": 1}
+{"time": "2026-12-12T13:29:07.796+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 54, "next_offset": 55, "vacancy_id": 107246452}
+{"time": "2026-12-12T13:29:08.027+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 55, "vacancy_id": 107224422}
+{"time": "2026-12-12T13:29:08.405+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107224422, "inserted": 1}
+{"time": "2026-12-12T13:29:08.414+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 55, "next_offset": 56, "vacancy_id": 107224422}
+{"time": "2026-12-12T13:29:09.056+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 56, "vacancy_id": 107222006}
+{"time": "2026-12-12T13:29:09.231+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107222006, "inserted": 1}
+{"time": "2026-12-12T13:29:09.232+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 56, "next_offset": 57, "vacancy_id": 107222006}
+{"time": "2026-12-12T13:29:09.469+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 57, "vacancy_id": 107212931}
+{"time": "2026-12-12T13:29:09.653+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107212931, "inserted": 1}
+{"time": "2026-12-12T13:29:09.655+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 57, "next_offset": 58, "vacancy_id": 107212931}
+{"time": "2026-12-12T13:29:10.014+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 58, "vacancy_id": 107037691}
+{"time": "2026-12-12T13:29:10.181+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107037691, "inserted": 1}
+{"time": "2026-12-12T13:29:10.183+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 58, "next_offset": 59, "vacancy_id": 107037691}
+{"time": "2026-12-12T13:29:10.466+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 59, "vacancy_id": 106932464}
+{"time": "2026-12-12T13:29:10.627+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106932464, "inserted": 1}
+{"time": "2026-12-12T13:29:10.629+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 59, "next_offset": 60, "vacancy_id": 106932464}
+{"time": "2026-12-12T13:29:10.987+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 60, "vacancy_id": 106787465}
+{"time": "2026-12-12T13:29:11.174+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106787465, "inserted": 1}
+{"time": "2026-12-12T13:29:11.176+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 60, "next_offset": 61, "vacancy_id": 106787465}
+{"time": "2026-12-12T13:29:11.428+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 61, "vacancy_id": 106757423}
+{"time": "2026-12-12T13:29:11.601+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106757423, "inserted": 1}
+{"time": "2026-12-12T13:29:11.602+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 61, "next_offset": 62, "vacancy_id": 106757423}
+{"time": "2026-12-12T13:29:11.848+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 62, "vacancy_id": 106740488}
+{"time": "2026-12-12T13:29:12.057+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106740488, "inserted": 1}
+{"time": "2026-12-12T13:29:12.058+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 62, "next_offset": 63, "vacancy_id": 106740488}
+{"time": "2026-12-12T13:29:12.359+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 63, "vacancy_id": 106527700}
+{"time": "2026-12-12T13:29:12.536+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106527700, "inserted": 1}
+{"time": "2026-12-12T13:29:12.537+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 63, "next_offset": 64, "vacancy_id": 106527700}
+{"time": "2026-12-12T13:29:13.005+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 64, "vacancy_id": 106522479}
+{"time": "2026-12-12T13:29:13.170+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106522479, "inserted": 1}
+{"time": "2026-12-12T13:29:13.171+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 64, "next_offset": 65, "vacancy_id": 106522479}
+{"time": "2026-12-12T13:29:13.626+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 65, "vacancy_id": 106520801}
+{"time": "2026-12-12T13:29:13.793+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106520801, "inserted": 1}
+{"time": "2026-12-12T13:29:13.798+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 65, "next_offset": 66, "vacancy_id": 106520801}
+{"time": "2026-12-12T13:29:13.965+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 66, "vacancy_id": 106493151}
+{"time": "2026-12-12T13:29:14.149+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106493151, "inserted": 1}
+{"time": "2026-12-12T13:29:14.151+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 66, "next_offset": 67, "vacancy_id": 106493151}
+{"time": "2026-12-12T13:29:14.508+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 67, "vacancy_id": 106343995}
+{"time": "2026-12-12T13:29:14.732+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106343995, "inserted": 1}
+{"time": "2026-12-12T13:29:14.736+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 67, "next_offset": 68, "vacancy_id": 106343995}
+{"time": "2026-12-12T13:29:15.100+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 68, "vacancy_id": 106253706}
+{"time": "2026-12-12T13:29:15.315+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106253706, "inserted": 1}
+{"time": "2026-12-12T13:29:15.317+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 68, "next_offset": 69, "vacancy_id": 106253706}
+{"time": "2026-12-12T13:29:15.640+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 69, "vacancy_id": 106049064}
+{"time": "2026-12-12T13:29:15.813+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106049064, "inserted": 1}
+{"time": "2026-12-12T13:29:15.814+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 69, "next_offset": 70, "vacancy_id": 106049064}
+{"time": "2026-12-12T13:29:16.179+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 70, "vacancy_id": 105874177}
+{"time": "2026-12-12T13:29:16.344+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105874177, "inserted": 1}
+{"time": "2026-12-12T13:29:16.345+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 70, "next_offset": 71, "vacancy_id": 105874177}
+{"time": "2026-12-12T13:29:16.504+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 71, "vacancy_id": 105829113}
+{"time": "2026-12-12T13:29:16.712+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105829113, "inserted": 1}
+{"time": "2026-12-12T13:29:16.714+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 71, "next_offset": 72, "vacancy_id": 105829113}
+{"time": "2026-12-12T13:29:17.003+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 72, "vacancy_id": 105822934}
+{"time": "2026-12-12T13:29:17.188+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105822934, "inserted": 1}
+{"time": "2026-12-12T13:29:17.190+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 72, "next_offset": 73, "vacancy_id": 105822934}
+{"time": "2026-12-12T13:29:17.398+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 73, "vacancy_id": 105488424}
+{"time": "2026-12-12T13:29:17.650+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 105488424, "inserted": 1}
+{"time": "2026-12-12T13:29:17.653+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 73, "next_offset": 74, "vacancy_id": 105488424}
+{"time": "2026-12-12T13:29:18.016+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 74, "vacancy_id": 103898422}
+{"time": "2026-12-12T13:29:18.438+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 103898422, "inserted": 1}
+{"time": "2026-12-12T13:29:18.442+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 74, "next_offset": 75, "vacancy_id": 103898422}
+{"time": "2026-12-12T13:31:25.640+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 75, "vacancy_id": 103868081}
+{"time": "2026-12-12T13:31:27.345+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 103868081, "inserted": 1}
+{"time": "2026-12-12T13:31:27.357+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 75, "next_offset": 76, "vacancy_id": 103868081}
+{"time": "2026-12-12T13:31:27.358+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 76, "vacancy_id": 99174192}
+{"time": "2026-12-12T13:31:29.154+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 99174192, "inserted": 1}
+{"time": "2026-12-12T13:31:29.162+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 76, "next_offset": 77, "vacancy_id": 99174192}
+{"time": "2026-12-12T13:31:29.162+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 77, "vacancy_id": 98004539}
+{"time": "2026-12-12T13:31:30.162+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 98004539, "inserted": 1}
+{"time": "2026-12-12T13:31:30.173+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 77, "next_offset": 78, "vacancy_id": 98004539}
+{"time": "2026-12-12T13:31:30.174+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 78, "vacancy_id": 97140656}
+{"time": "2026-12-12T13:31:30.666+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 97140656, "inserted": 1}
+{"time": "2026-12-12T13:31:30.677+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 78, "next_offset": 79, "vacancy_id": 97140656}
+{"time": "2026-12-12T13:31:30.677+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 79, "vacancy_id": 93343269}
+{"time": "2026-12-12T13:31:31.020+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 93343269, "inserted": 1}
+{"time": "2026-12-12T13:31:31.023+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 79, "next_offset": 80, "vacancy_id": 93343269}
+{"time": "2026-12-12T13:31:31.024+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 80, "vacancy_id": 92547681}
+{"time": "2026-12-12T13:31:31.397+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 92547681, "inserted": 1}
+{"time": "2026-12-12T13:31:31.412+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 80, "next_offset": 81, "vacancy_id": 92547681}
+{"time": "2026-12-12T13:31:31.413+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 81, "vacancy_id": 91292543}
+{"time": "2026-12-12T13:31:31.896+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 91292543, "inserted": 1}
+{"time": "2026-12-12T13:31:31.902+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 81, "next_offset": 82, "vacancy_id": 91292543}
+{"time": "2026-12-12T13:31:31.902+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 82, "vacancy_id": 91292490}
+{"time": "2026-12-12T13:31:32.321+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 91292490, "inserted": 1}
+{"time": "2026-12-12T13:31:32.327+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 82, "next_offset": 83, "vacancy_id": 91292490}
+{"time": "2026-12-12T13:31:32.328+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 83, "vacancy_id": 87266039}
+{"time": "2026-12-12T13:31:33.255+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 87266039, "inserted": 1}
+{"time": "2026-12-12T13:31:33.272+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 83, "next_offset": 84, "vacancy_id": 87266039}
+{"time": "2026-12-12T13:31:33.274+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 84, "vacancy_id": 87220832}
+{"time": "2026-12-12T13:31:33.914+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 87220832, "inserted": 1}
+{"time": "2026-12-12T13:31:33.926+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 84, "next_offset": 85, "vacancy_id": 87220832}
+{"time": "2026-12-12T13:31:33.927+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 85, "vacancy_id": 107218773}
+{"time": "2026-12-12T13:31:34.424+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107218773, "inserted": 1}
+{"time": "2026-12-12T13:31:34.431+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 85, "next_offset": 86, "vacancy_id": 107218773}
+{"time": "2026-12-12T13:31:34.432+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 86, "vacancy_id": 107218080}
+{"time": "2026-12-12T13:31:34.981+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107218080, "inserted": 1}
+{"time": "2026-12-12T13:31:35.005+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 86, "next_offset": 87, "vacancy_id": 107218080}
+{"time": "2026-12-12T13:31:35.006+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 87, "vacancy_id": 107217884}
+{"time": "2026-12-12T13:31:35.690+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107217884, "inserted": 1}
+{"time": "2026-12-12T13:31:35.710+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 87, "next_offset": 88, "vacancy_id": 107217884}
+{"time": "2026-12-12T13:31:35.713+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 88, "vacancy_id": 107217632}
+{"time": "2026-12-12T13:31:37.221+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107217632, "inserted": 1}
+{"time": "2026-12-12T13:31:37.235+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 88, "next_offset": 89, "vacancy_id": 107217632}
+{"time": "2026-12-12T13:31:37.236+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 89, "vacancy_id": 107217503}
+{"time": "2026-12-12T13:31:38.125+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107217503, "inserted": 1}
+{"time": "2026-12-12T13:31:38.138+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 89, "next_offset": 90, "vacancy_id": 107217503}
+{"time": "2026-12-12T13:31:38.139+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 90, "vacancy_id": 107216678}
+{"time": "2026-12-12T13:31:39.000+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107216678, "inserted": 1}
+{"time": "2026-12-12T13:31:39.014+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 90, "next_offset": 91, "vacancy_id": 107216678}
+{"time": "2026-12-12T13:31:39.015+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 91, "vacancy_id": 107216485}
+{"time": "2026-12-12T13:31:39.355+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107216485, "inserted": 1}
+{"time": "2026-12-12T13:31:39.357+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 91, "next_offset": 92, "vacancy_id": 107216485}
+{"time": "2026-12-12T13:31:39.358+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 92, "vacancy_id": 107215476}
+{"time": "2026-12-12T13:31:39.586+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107215476, "inserted": 1}
+{"time": "2026-12-12T13:31:39.591+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 92, "next_offset": 93, "vacancy_id": 107215476}
+{"time": "2026-12-12T13:31:39.692+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 93, "vacancy_id": 107214195}
+{"time": "2026-12-12T13:31:40.338+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107214195, "inserted": 1}
+{"time": "2026-12-12T13:31:40.351+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 93, "next_offset": 94, "vacancy_id": 107214195}
+{"time": "2026-12-12T13:31:40.352+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 94, "vacancy_id": 107213444}
+{"time": "2026-12-12T13:31:40.775+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107213444, "inserted": 1}
+{"time": "2026-12-12T13:31:40.781+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 94, "next_offset": 95, "vacancy_id": 107213444}
+{"time": "2026-12-12T13:31:40.781+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 95, "vacancy_id": 107212832}
+{"time": "2026-12-12T13:31:41.095+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107212832, "inserted": 1}
+{"time": "2026-12-12T13:31:41.097+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 95, "next_offset": 96, "vacancy_id": 107212832}
+{"time": "2026-12-12T13:31:41.149+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 96, "vacancy_id": 107211474}
+{"time": "2026-12-12T13:31:41.626+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107211474, "inserted": 1}
+{"time": "2026-12-12T13:31:41.636+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 96, "next_offset": 97, "vacancy_id": 107211474}
+{"time": "2026-12-12T13:31:41.669+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 97, "vacancy_id": 107210534}
+{"time": "2026-12-12T13:31:42.486+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107210534, "inserted": 1}
+{"time": "2026-12-12T13:31:42.499+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 97, "next_offset": 98, "vacancy_id": 107210534}
+{"time": "2026-12-12T13:31:42.856+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 98, "vacancy_id": 107207472}
+{"time": "2026-12-12T13:31:44.367+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107207472, "inserted": 1}
+{"time": "2026-12-12T13:31:44.381+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 98, "next_offset": 99, "vacancy_id": 107207472}
+{"time": "2026-12-12T13:31:44.387+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 99, "vacancy_id": 107207423}
+{"time": "2026-12-12T13:31:45.542+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107207423, "inserted": 1}
+{"time": "2026-12-12T13:31:45.549+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 99, "next_offset": 100, "vacancy_id": 107207423}
+{"time": "2026-12-12T13:31:45.550+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 100, "vacancy_id": 107206606}
+{"time": "2026-12-12T13:31:46.811+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107206606, "inserted": 1}
+{"time": "2026-12-12T13:31:46.820+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 100, "next_offset": 101, "vacancy_id": 107206606}
+{"time": "2026-12-12T13:31:46.821+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 101, "vacancy_id": 107205435}
+{"time": "2026-12-12T13:31:48.061+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107205435, "inserted": 1}
+{"time": "2026-12-12T13:31:48.133+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 101, "next_offset": 102, "vacancy_id": 107205435}
+{"time": "2026-12-12T13:31:48.136+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 102, "vacancy_id": 107204019}
+{"time": "2026-12-12T13:31:50.797+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107204019, "inserted": 1}
+{"time": "2026-12-12T13:31:50.862+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 102, "next_offset": 103, "vacancy_id": 107204019}
+{"time": "2026-12-12T13:31:50.863+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 103, "vacancy_id": 107203304}
+{"time": "2026-12-12T13:31:52.005+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107203304, "inserted": 1}
+{"time": "2026-12-12T13:31:52.025+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 103, "next_offset": 104, "vacancy_id": 107203304}
+{"time": "2026-12-12T13:31:52.026+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 104, "vacancy_id": 107203177}
+{"time": "2026-12-12T13:31:52.695+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107203177, "inserted": 1}
+{"time": "2026-12-12T13:31:52.700+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 104, "next_offset": 105, "vacancy_id": 107203177}
+{"time": "2026-12-12T13:31:52.701+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 105, "vacancy_id": 107200533}
+{"time": "2026-12-12T13:31:53.462+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107200533, "inserted": 1}
+{"time": "2026-12-12T13:31:53.502+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 105, "next_offset": 106, "vacancy_id": 107200533}
+{"time": "2026-12-12T13:31:53.503+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 106, "vacancy_id": 107198773}
+{"time": "2026-12-12T13:31:54.089+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107198773, "inserted": 1}
+{"time": "2026-12-12T13:31:54.093+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 106, "next_offset": 107, "vacancy_id": 107198773}
+{"time": "2026-12-12T13:31:54.094+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 107, "vacancy_id": 107197790}
+{"time": "2026-12-12T13:31:54.578+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107197790, "inserted": 1}
+{"time": "2026-12-12T13:31:54.595+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 107, "next_offset": 108, "vacancy_id": 107197790}
+{"time": "2026-12-12T13:31:54.596+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 108, "vacancy_id": 107195347}
+{"time": "2026-12-12T13:31:55.189+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107195347, "inserted": 1}
+{"time": "2026-12-12T13:31:55.194+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 108, "next_offset": 109, "vacancy_id": 107195347}
+{"time": "2026-12-12T13:31:55.194+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 109, "vacancy_id": 107195286}
+{"time": "2026-12-12T13:31:55.801+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107195286, "inserted": 1}
+{"time": "2026-12-12T13:31:55.809+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 109, "next_offset": 110, "vacancy_id": 107195286}
+{"time": "2026-12-12T13:31:55.809+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 110, "vacancy_id": 107194114}
+{"time": "2026-12-12T13:31:56.375+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107194114, "inserted": 1}
+{"time": "2026-12-12T13:31:56.380+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 110, "next_offset": 111, "vacancy_id": 107194114}
+{"time": "2026-12-12T13:31:56.381+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 111, "vacancy_id": 107193475}
+{"time": "2026-12-12T13:31:57.045+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107193475, "inserted": 1}
+{"time": "2026-12-12T13:31:57.053+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 111, "next_offset": 112, "vacancy_id": 107193475}
+{"time": "2026-12-12T13:31:57.055+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 112, "vacancy_id": 107191127}
+{"time": "2026-12-12T13:31:57.721+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107191127, "inserted": 1}
+{"time": "2026-12-12T13:31:57.730+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 112, "next_offset": 113, "vacancy_id": 107191127}
+{"time": "2026-12-12T13:31:57.731+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 113, "vacancy_id": 107188312}
+{"time": "2026-12-12T13:31:58.567+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107188312, "inserted": 1}
+{"time": "2026-12-12T13:31:58.583+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 113, "next_offset": 114, "vacancy_id": 107188312}
+{"time": "2026-12-12T13:31:58.584+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 114, "vacancy_id": 107187963}
+{"time": "2026-12-12T13:31:59.338+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107187963, "inserted": 1}
+{"time": "2026-12-12T13:31:59.345+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 114, "next_offset": 115, "vacancy_id": 107187963}
+{"time": "2026-12-12T13:31:59.346+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 115, "vacancy_id": 107186481}
+{"time": "2026-12-12T13:32:00.023+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107186481, "inserted": 1}
+{"time": "2026-12-12T13:32:00.031+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 115, "next_offset": 116, "vacancy_id": 107186481}
+{"time": "2026-12-12T13:32:00.032+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 116, "vacancy_id": 107184739}
+{"time": "2026-12-12T13:32:00.580+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107184739, "inserted": 1}
+{"time": "2026-12-12T13:32:00.584+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 116, "next_offset": 117, "vacancy_id": 107184739}
+{"time": "2026-12-12T13:32:00.584+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 117, "vacancy_id": 107184559}
+{"time": "2026-12-12T13:32:01.030+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107184559, "inserted": 1}
+{"time": "2026-12-12T13:32:01.033+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 117, "next_offset": 118, "vacancy_id": 107184559}
+{"time": "2026-12-12T13:32:01.033+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 118, "vacancy_id": 107183249}
+{"time": "2026-12-12T13:32:01.413+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107183249, "inserted": 1}
+{"time": "2026-12-12T13:32:01.415+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 118, "next_offset": 119, "vacancy_id": 107183249}
+{"time": "2026-12-12T13:32:01.416+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 119, "vacancy_id": 107183106}
+{"time": "2026-12-12T13:32:01.794+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107183106, "inserted": 1}
+{"time": "2026-12-12T13:32:01.796+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 119, "next_offset": 120, "vacancy_id": 107183106}
+{"time": "2026-12-12T13:32:01.796+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 120, "vacancy_id": 107180265}
+{"time": "2026-12-12T13:32:02.264+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107180265, "inserted": 1}
+{"time": "2026-12-12T13:32:02.267+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 120, "next_offset": 121, "vacancy_id": 107180265}
+{"time": "2026-12-12T13:32:02.267+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 121, "vacancy_id": 107179918}
+{"time": "2026-12-12T13:32:02.690+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107179918, "inserted": 1}
+{"time": "2026-12-12T13:32:02.692+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 121, "next_offset": 122, "vacancy_id": 107179918}
+{"time": "2026-12-12T13:32:02.692+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 122, "vacancy_id": 107179725}
+{"time": "2026-12-12T13:32:03.024+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107179725, "inserted": 1}
+{"time": "2026-12-12T13:32:03.025+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 122, "next_offset": 123, "vacancy_id": 107179725}
+{"time": "2026-12-12T13:32:03.026+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 123, "vacancy_id": 107178219}
+{"time": "2026-12-12T13:32:03.427+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107178219, "inserted": 1}
+{"time": "2026-12-12T13:32:03.429+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 123, "next_offset": 124, "vacancy_id": 107178219}
+{"time": "2026-12-12T13:32:03.430+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 124, "vacancy_id": 107177710}
+{"time": "2026-12-12T13:32:03.814+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107177710, "inserted": 1}
+{"time": "2026-12-12T13:32:03.816+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 124, "next_offset": 125, "vacancy_id": 107177710}
+{"time": "2026-12-12T13:32:03.816+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 125, "vacancy_id": 107176281}
+{"time": "2026-12-12T13:32:04.236+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107176281, "inserted": 1}
+{"time": "2026-12-12T13:32:04.242+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 125, "next_offset": 126, "vacancy_id": 107176281}
+{"time": "2026-12-12T13:32:04.243+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 126, "vacancy_id": 107165452}
+{"time": "2026-12-12T13:32:04.634+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 107165452, "inserted": 1}
+{"time": "2026-12-12T13:32:04.638+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 126, "next_offset": 127, "vacancy_id": 107165452}
+{"time": "2026-12-12T13:32:04.638+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 127, "vacancy_id": 106994443}
+{"time": "2026-12-12T13:32:05.072+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106994443, "inserted": 1}
+{"time": "2026-12-12T13:32:05.074+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 127, "next_offset": 128, "vacancy_id": 106994443}
+{"time": "2026-12-12T13:32:05.074+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 128, "vacancy_id": 106969321}
+{"time": "2026-12-12T13:32:05.451+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106969321, "inserted": 1}
+{"time": "2026-12-12T13:32:05.454+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 128, "next_offset": 129, "vacancy_id": 106969321}
+{"time": "2026-12-12T13:32:05.454+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 129, "vacancy_id": 106950997}
+{"time": "2026-12-12T13:32:05.831+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106950997, "inserted": 1}
+{"time": "2026-12-12T13:32:05.833+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 129, "next_offset": 130, "vacancy_id": 106950997}
+{"time": "2026-12-12T13:32:05.833+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 130, "vacancy_id": 106924379}
+{"time": "2026-12-12T13:32:06.322+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106924379, "inserted": 1}
+{"time": "2026-12-12T13:32:06.324+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 130, "next_offset": 131, "vacancy_id": 106924379}
+{"time": "2026-12-12T13:32:06.324+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 131, "vacancy_id": 106923382}
+{"time": "2026-12-12T13:32:06.792+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106923382, "inserted": 1}
+{"time": "2026-12-12T13:32:06.794+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 131, "next_offset": 132, "vacancy_id": 106923382}
+{"time": "2026-12-12T13:32:06.795+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 132, "vacancy_id": 106902636}
+{"time": "2026-12-12T13:32:07.200+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106902636, "inserted": 1}
+{"time": "2026-12-12T13:32:07.202+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 132, "next_offset": 133, "vacancy_id": 106902636}
+{"time": "2026-12-12T13:32:07.202+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 133, "vacancy_id": 106900983}
+{"time": "2026-12-12T13:32:07.691+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106900983, "inserted": 1}
+{"time": "2026-12-12T13:32:07.694+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 133, "next_offset": 134, "vacancy_id": 106900983}
+{"time": "2026-12-12T13:32:07.694+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 134, "vacancy_id": 106899397}
+{"time": "2026-12-12T13:32:08.344+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106899397, "inserted": 1}
+{"time": "2026-12-12T13:32:08.349+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 134, "next_offset": 135, "vacancy_id": 106899397}
+{"time": "2026-12-12T13:32:08.350+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 135, "vacancy_id": 106887159}
+{"time": "2026-12-12T13:32:08.968+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106887159, "inserted": 1}
+{"time": "2026-12-12T13:32:08.972+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 135, "next_offset": 136, "vacancy_id": 106887159}
+{"time": "2026-12-12T13:32:08.973+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 136, "vacancy_id": 106877656}
+{"time": "2026-12-12T13:32:09.406+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106877656, "inserted": 1}
+{"time": "2026-12-12T13:32:09.407+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 136, "next_offset": 137, "vacancy_id": 106877656}
+{"time": "2026-12-12T13:32:09.408+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 137, "vacancy_id": 106876818}
+{"time": "2026-12-12T13:32:09.867+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106876818, "inserted": 1}
+{"time": "2026-12-12T13:32:09.869+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 137, "next_offset": 138, "vacancy_id": 106876818}
+{"time": "2026-12-12T13:32:09.870+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 138, "vacancy_id": 106824956}
+{"time": "2026-12-12T13:32:10.467+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106824956, "inserted": 1}
+{"time": "2026-12-12T13:32:10.471+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 138, "next_offset": 139, "vacancy_id": 106824956}
+{"time": "2026-12-12T13:32:10.471+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 139, "vacancy_id": 106732794}
+{"time": "2026-12-12T13:32:11.039+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106732794, "inserted": 1}
+{"time": "2026-12-12T13:32:11.043+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 139, "next_offset": 140, "vacancy_id": 106732794}
+{"time": "2026-12-12T13:32:11.043+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 140, "vacancy_id": 106729594}
+{"time": "2026-12-12T13:32:11.641+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106729594, "inserted": 1}
+{"time": "2026-12-12T13:32:11.647+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 140, "next_offset": 141, "vacancy_id": 106729594}
+{"time": "2026-12-12T13:32:11.649+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 141, "vacancy_id": 106726541}
+{"time": "2026-12-12T13:32:12.508+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106726541, "inserted": 1}
+{"time": "2026-12-12T13:32:12.518+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 141, "next_offset": 142, "vacancy_id": 106726541}
+{"time": "2026-12-12T13:32:12.518+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 142, "vacancy_id": 106707431}
+{"time": "2026-12-12T13:32:13.475+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106707431, "inserted": 1}
+{"time": "2026-12-12T13:32:13.484+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 142, "next_offset": 143, "vacancy_id": 106707431}
+{"time": "2026-12-12T13:32:13.485+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 143, "vacancy_id": 106693588}
+{"time": "2026-12-12T13:32:14.106+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106693588, "inserted": 1}
+{"time": "2026-12-12T13:32:14.108+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 143, "next_offset": 144, "vacancy_id": 106693588}
+{"time": "2026-12-12T13:32:14.108+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 144, "vacancy_id": 106678174}
+{"time": "2026-12-12T13:32:14.603+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106678174, "inserted": 1}
+{"time": "2026-12-12T13:32:14.606+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 144, "next_offset": 145, "vacancy_id": 106678174}
+{"time": "2026-12-12T13:32:14.606+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 145, "vacancy_id": 106444244}
+{"time": "2026-12-12T13:32:14.890+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106444244, "inserted": 1}
+{"time": "2026-12-12T13:32:14.891+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 145, "next_offset": 146, "vacancy_id": 106444244}
+{"time": "2026-12-12T13:32:14.891+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 146, "vacancy_id": 106436083}
+{"time": "2026-12-12T13:32:15.130+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106436083, "inserted": 1}
+{"time": "2026-12-12T13:32:15.131+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 146, "next_offset": 147, "vacancy_id": 106436083}
+{"time": "2026-12-12T13:32:15.131+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 147, "vacancy_id": 106418355}
+{"time": "2026-12-12T13:32:15.363+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106418355, "inserted": 1}
+{"time": "2026-12-12T13:32:15.364+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 147, "next_offset": 148, "vacancy_id": 106418355}
+{"time": "2026-12-12T13:32:15.364+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 148, "vacancy_id": 106198626}
+{"time": "2026-12-12T13:32:15.620+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106198626, "inserted": 1}
+{"time": "2026-12-12T13:32:15.622+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 148, "next_offset": 149, "vacancy_id": 106198626}
+{"time": "2026-12-12T13:32:15.622+00:00", "event": "received", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 149, "vacancy_id": 106189389}
+{"time": "2026-12-12T13:32:15.850+00:00", "event": "iceberg_write", "table": "streaming.answers", "vacancy_id": 106189389, "inserted": 1}
+{"time": "2026-12-12T13:32:15.851+00:00", "event": "committed", "group": "vacancies-iceberg-sink", "topic": "answers", "partition": 0, "offset": 149, "next_offset": 150, "vacancy_id": 106189389}
+{"time": "2026-12-12T13:32:19.705+00:00", "event": "consumer_stopped", "group": "vacancies-iceberg-sink", "topic": "answers"}

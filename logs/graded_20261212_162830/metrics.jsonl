@@ -1,0 +1,5 @@
+{"sampled_at": "2026-12-12T13:28:54.056+00:00", "current_offset": 32, "log_end_offset": 150, "lag": 118, "phase": "processing", "iceberg_sampled_at": "2026-12-12T13:28:55.930+00:00", "iceberg_rows": 32, "pending_iceberg": 118}
+{"sampled_at": "2026-12-12T13:29:18.043+00:00", "current_offset": 75, "log_end_offset": 150, "lag": 75, "phase": "stopped", "iceberg_sampled_at": "2026-12-12T13:29:19.654+00:00", "iceberg_rows": 75, "pending_iceberg": 75}
+{"sampled_at": "2026-12-12T13:30:18.042+00:00", "current_offset": 75, "log_end_offset": 150, "lag": 75, "phase": "mid_pause", "iceberg_sampled_at": "2026-12-12T13:30:19.512+00:00", "iceberg_rows": 75, "pending_iceberg": 75}
+{"sampled_at": "2026-12-12T13:31:18.101+00:00", "current_offset": 75, "log_end_offset": 150, "lag": 75, "phase": "before_restart", "iceberg_sampled_at": "2026-12-12T13:31:19.830+00:00", "iceberg_rows": 75, "pending_iceberg": 75}
+{"sampled_at": "2026-12-12T13:32:15.889+00:00", "current_offset": 150, "log_end_offset": 150, "lag": 0, "phase": "complete", "iceberg_sampled_at": "2026-12-12T13:32:17.672+00:00", "iceberg_rows": 150, "pending_iceberg": 0}

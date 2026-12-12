@@ -1,0 +1,36 @@
+[2026-12-12T13:28:54.056+00:00] processing
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+vacancies-decision vacancies       0          32              150             118             rdkafka-b94388b1-0c5f-47a1-8725-8117c2c7d057 /172.19.0.1     rdkafka
+
+[2026-12-12T13:29:18.043+00:00] stopped
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+vacancies-decision vacancies       0          75              150             75              rdkafka-b94388b1-0c5f-47a1-8725-8117c2c7d057 /172.19.0.1     rdkafka
+
+[2026-12-12T13:30:18.042+00:00] mid_pause
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+vacancies-decision vacancies       0          75              150             75              -               -               -
+
+Consumer group 'vacancies-decision' has no active members.
+
+[2026-12-12T13:31:18.101+00:00] before_restart
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+vacancies-decision vacancies       0          75              150             75              -               -               -
+
+Consumer group 'vacancies-decision' has no active members.
+
+[2026-12-12T13:32:15.889+00:00] complete
+
+GROUP              TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+vacancies-decision vacancies       0          150             150             0               -               -               -
+
+Consumer group 'vacancies-decision' has no active members.
+
+[2026-12-12T13:32:18.263+00:00] sink_complete
+
+GROUP                  TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+vacancies-iceberg-sink answers         0          150             150             0               rdkafka-327b7194-238d-4703-aeec-f3e546215c95 /172.19.0.1     rdkafka
+
