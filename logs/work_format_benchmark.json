@@ -1,0 +1,930 @@
+{
+  "source_snapshot_id": 574945962869203921,
+  "batch_sha256": "7a43a50584c6a13c6f7b3b50941eaf1097b3c6e158385e945e0549feff17a11f",
+  "model": "kev-gguf:0.8b-q8_0",
+  "model_digest": "393deed23c37d50c4b904a9e8f00b6b536acacabbe6b827fb1a5021d8bb7cee9",
+  "ollama_version": "0.40.18",
+  "context_tokens": 4096,
+  "chunk_size_chars": 1600,
+  "overlap_chars": 240,
+  "question": {
+    "work_format": {
+      "type": "choice",
+      "instructions": "Какой формат предлагается сотруднику этой вакансии на момент найма? Если доступны разные форматы, выбери полностью удалённый, затем гибридный. Удалёнка других сотрудников и возможная удалёнка в будущем не считаются. Офисное рабочее место в условиях вакансии указывает на офис. Гибкий график сам по себе не определяет формат.",
+      "criteria": {
+        "офис": "Работа в офисе",
+        "гибрид": "Часть времени в офисе, часть из дома",
+        "удалённо": "Полностью удалённая работа",
+        "не указано": "Формат работы в вакансии не указан"
+      }
+    }
+  },
+  "aggregation_priority": [
+    "удалённо",
+    "гибрид",
+    "офис",
+    "не указано"
+  ],
+  "warmup": {
+    "answer": "офис",
+    "seconds": 1.7786920409998856,
+    "input_tokens": 133,
+    "cached_tokens": null
+  },
+  "oversized_control": {
+    "seconds": 0.013585041015176103,
+    "context_error": "{\"error\":\"request (4628 tokens) exceeds the available context size (4096 tokens), try increasing it\"}",
+    "answer": null
+  },
+  "sample_size": 20,
+  "totals": {
+    "full": {
+      "correct": 9,
+      "seconds": 15.169188416999532,
+      "requests": 20
+    },
+    "chunks": {
+      "correct": 9,
+      "seconds": 20.755118879955262,
+      "requests": 54
+    }
+  },
+  "chunks_to_full_time_ratio": 1.3682418801454,
+  "changed_ids": [
+    106729594,
+    106121883,
+    98004539,
+    106104222,
+    106552857,
+    107135916,
+    107207472,
+    106387648
+  ],
+  "full_context_rejections": [],
+  "measurements": [
+    {
+      "vacancy_id": 107222006,
+      "description_chars": 4516,
+      "label": "гибрид",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "офис",
+        "seconds": 0.9517354579875246,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.9517354579875246,
+            "input_tokens": 1268,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.347143666993361,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.36674512500758283,
+            "input_tokens": 510,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.41065054200589657,
+            "input_tokens": 547,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.3871113749919459,
+            "input_tokens": 513,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.18263662498793565,
+            "input_tokens": 251,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107256703,
+      "description_chars": 4056,
+      "label": "не указано",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "не указано",
+        "seconds": 1.0916553330025636,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.3904754579998553,
+            "input_tokens": 517,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.362666041997727,
+            "input_tokens": 510,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.3385138330049813,
+            "input_tokens": 458,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "не указано",
+        "seconds": 1.0507190420175903,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 1.0507190420175903,
+            "input_tokens": 1094,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106729594,
+      "description_chars": 3431,
+      "label": "удалённо",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.6872083329944871,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.6872083329944871,
+            "input_tokens": 947,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.9600459159701131,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.36602845799643546,
+            "input_tokens": 510,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.36754304097848944,
+            "input_tokens": 508,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.22647441699518822,
+            "input_tokens": 294,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106121883,
+      "description_chars": 3377,
+      "label": "удалённо",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.0037043319898658,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.4107021660020109,
+            "input_tokens": 518,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.38078895799117163,
+            "input_tokens": 506,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.2122132079966832,
+            "input_tokens": 287,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.7048876250046305,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.7048876250046305,
+            "input_tokens": 935,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 98004539,
+      "description_chars": 3347,
+      "label": "удалённо",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.8602257079910487,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.8602257079910487,
+            "input_tokens": 914,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.3705009589903057,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.5079237500031013,
+            "input_tokens": 479,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.49131541699171066,
+            "input_tokens": 496,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.3712617919954937,
+            "input_tokens": 317,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107193475,
+      "description_chars": 3319,
+      "label": "офис",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.1655389590596315,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.5051009170128964,
+            "input_tokens": 528,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.40003441701992415,
+            "input_tokens": 462,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.2604036250268109,
+            "input_tokens": 273,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "офис",
+        "seconds": 0.8140314159973059,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.8140314159973059,
+            "input_tokens": 901,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106618550,
+      "description_chars": 3182,
+      "label": "офис",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "офис",
+        "seconds": 0.9163577500148676,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.9163577500148676,
+            "input_tokens": 1005,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.2822634169715457,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.5134190829994623,
+            "input_tokens": 563,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.520820041972911,
+            "input_tokens": 561,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.24802429199917242,
+            "input_tokens": 276,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107200533,
+      "description_chars": 3092,
+      "label": "офис",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.0777760829951148,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.42472112498944625,
+            "input_tokens": 480,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.4226972080068663,
+            "input_tokens": 463,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.23035774999880232,
+            "input_tokens": 229,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "офис",
+        "seconds": 0.7165135419927537,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.7165135419927537,
+            "input_tokens": 801,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106104222,
+      "description_chars": 3068,
+      "label": "удалённо",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.7570231659919955,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.7570231659919955,
+            "input_tokens": 867,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.162540083983913,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.46575308399042115,
+            "input_tokens": 499,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.4717178750142921,
+            "input_tokens": 519,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.22506912497919984,
+            "input_tokens": 226,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 91292490,
+      "description_chars": 3012,
+      "label": "офис",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.2587793339625932,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.5089082919876091,
+            "input_tokens": 538,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.5582612089929171,
+            "input_tokens": 545,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.19160983298206702,
+            "input_tokens": 210,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "офис",
+        "seconds": 0.7514585000171792,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.7514585000171792,
+            "input_tokens": 919,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106552857,
+      "description_chars": 3003,
+      "label": "удалённо",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.8041606670012698,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.8041606670012698,
+            "input_tokens": 866,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.151253749994794,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.4761189589917194,
+            "input_tokens": 511,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.47847433300921693,
+            "input_tokens": 531,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.19666045799385756,
+            "input_tokens": 199,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106732794,
+      "description_chars": 2975,
+      "label": "офис",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.0878862499957904,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.4625660000019707,
+            "input_tokens": 519,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.4640747499943245,
+            "input_tokens": 527,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.16124549999949522,
+            "input_tokens": 177,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "офис",
+        "seconds": 0.7466686670086347,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.7466686670086347,
+            "input_tokens": 863,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107135916,
+      "description_chars": 2968,
+      "label": "гибрид",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.757457166997483,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.757457166997483,
+            "input_tokens": 871,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 1.0676546260365285,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.41258104200824164,
+            "input_tokens": 502,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.4763015420176089,
+            "input_tokens": 546,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.17877204201067798,
+            "input_tokens": 204,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 91292543,
+      "description_chars": 2861,
+      "label": "офис",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.8979189179954119,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.4523430840054061,
+            "input_tokens": 545,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.4455758339900058,
+            "input_tokens": 544,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "офис",
+        "seconds": 0.71812408400001,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.71812408400001,
+            "input_tokens": 885,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107155256,
+      "description_chars": 2842,
+      "label": "офис",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "офис",
+        "seconds": 0.6771847500058357,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.6771847500058357,
+            "input_tokens": 826,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.8500237920088693,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.4357055420114193,
+            "input_tokens": 521,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.41431824999745004,
+            "input_tokens": 510,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107207472,
+      "description_chars": 2804,
+      "label": "удалённо",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.8449806669959798,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.43833312499918975,
+            "input_tokens": 527,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.4066475419967901,
+            "input_tokens": 503,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.7065301249967888,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.7065301249967888,
+            "input_tokens": 836,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 107262505,
+      "description_chars": 2787,
+      "label": "гибрид",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "офис",
+        "seconds": 0.7201039169740397,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.7201039169740397,
+            "input_tokens": 892,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.9062231670250185,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.45791487500537187,
+            "input_tokens": 548,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.4483082920196466,
+            "input_tokens": 537,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106108113,
+      "description_chars": 2658,
+      "label": "удалённо",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "не указано",
+        "seconds": 0.7441654999856837,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.3974883329938166,
+            "input_tokens": 492,
+            "cached_tokens": null
+          },
+          {
+            "answer": "не указано",
+            "seconds": 0.3466771669918671,
+            "input_tokens": 434,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.603377499995986,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.603377499995986,
+            "input_tokens": 744,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106950997,
+      "description_chars": 2658,
+      "label": "офис",
+      "order": [
+        "full",
+        "chunks"
+      ],
+      "full": {
+        "answer": "офис",
+        "seconds": 0.6009455000166781,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.6009455000166781,
+            "input_tokens": 726,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.7184472090157215,
+        "calls": [
+          {
+            "answer": "офис",
+            "seconds": 0.3533435420249589,
+            "input_tokens": 446,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.3651036669907626,
+            "input_tokens": 450,
+            "cached_tokens": null
+          }
+        ]
+      }
+    },
+    {
+      "vacancy_id": 106387648,
+      "description_chars": 2654,
+      "label": "удалённо",
+      "order": [
+        "chunks",
+        "full"
+      ],
+      "chunks": {
+        "answer": "офис",
+        "seconds": 0.766616916982457,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.415779000002658,
+            "input_tokens": 510,
+            "cached_tokens": null
+          },
+          {
+            "answer": "офис",
+            "seconds": 0.35083791697979905,
+            "input_tokens": 447,
+            "cached_tokens": null
+          }
+        ]
+      },
+      "full": {
+        "answer": "не указано",
+        "seconds": 0.624475499993423,
+        "calls": [
+          {
+            "answer": "не указано",
+            "seconds": 0.624475499993423,
+            "input_tokens": 770,
+            "cached_tokens": null
+          }
+        ]
+      }
+    }
+  ]
+}
