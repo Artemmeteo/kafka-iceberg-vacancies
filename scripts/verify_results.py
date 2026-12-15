@@ -1,4 +1,3 @@
-"""Сверка завершённого прогона и экспорт проверенного снапшота Iceberg."""
 import argparse
 import csv
 import json

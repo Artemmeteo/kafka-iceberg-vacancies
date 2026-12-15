@@ -26,7 +26,6 @@ def validator(contract):
 
 
 def read_completed_topic(topic, group, count, contract):
-    """Проверить offsets группы и прочитать партицию без подтверждения сообщений."""
     consumer = Consumer({
         "bootstrap.servers": os.environ["KAFKA_BOOTSTRAP_SERVERS"],
         "group.id": group,
