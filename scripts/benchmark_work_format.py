@@ -1,4 +1,4 @@
-"""Парное сравнение классификации целого описания и его частей."""
+import argparse
 import json
 import os
 from hashlib import sha256
@@ -50,15 +50,23 @@ def measure(client, model, name, description):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Сравнить целый текст вакансии и чанки")
+    parser.add_argument("--all", action="store_true", help="Проверить весь батч вакансий")
+    args = parser.parse_args()
+
     payload = Path("data/vacancies.jsonl").read_bytes()
     manifest = json.loads(Path("data/vacancy_ids.json").read_bytes())
     if sha256(payload).hexdigest() != manifest["batch_sha256"]:
         raise ValueError("Хеш входного батча расходится с манифестом")
     batch = [json.loads(line) for line in payload.splitlines()]
-    sample = sorted(batch, key=lambda row: (-len(row["description"]), row["vacancy_id"]))[:SAMPLE_SIZE]
+    if [row["vacancy_id"] for row in batch] != manifest["vacancy_ids"]:
+        raise ValueError("Порядок ID в батче расходится с манифестом")
+    ranked = sorted(batch, key=lambda row: (-len(row["description"]), row["vacancy_id"]))
+    longest = ranked[:SAMPLE_SIZE]
+    sample = ranked if args.all else longest
     manual = json.loads(Path("data/work_format_labels.json").read_bytes())
     labels = {row["vacancy_id"]: row["work_format"] for row in manual["labels"]}
-    if len(labels) != SAMPLE_SIZE or labels.keys() != {row["vacancy_id"] for row in sample}:
+    if len(labels) != SAMPLE_SIZE or labels.keys() != {row["vacancy_id"] for row in longest}:
         raise ValueError("Ручная разметка должна покрывать 20 самых длинных описаний")
     if any(label not in FORMAT_PRIORITY for label in labels.values()):
         raise ValueError("Ручная разметка содержит недопустимый формат")
@@ -85,7 +93,7 @@ def main():
             result = {
                 "vacancy_id": vacancy_id,
                 "description_chars": len(description),
-                "label": labels[vacancy_id],
+                "label": labels.get(vacancy_id),
                 "order": list(modes),
             }
             for mode in modes:
@@ -104,12 +112,15 @@ def main():
                     "calls": calls,
                 }
             measurements.append(result)
-            print(f"{index + 1:02}/{SAMPLE_SIZE} {vacancy_id}", flush=True)
+            print(f"{index + 1:02}/{len(sample)} {vacancy_id}", flush=True)
 
     totals = {}
     for mode in ("full", "chunks"):
         totals[mode] = {
-            "correct": sum(row[mode]["answer"] == row["label"] for row in measurements),
+            "correct": sum(
+                row["label"] is not None and row[mode]["answer"] == row["label"]
+                for row in measurements
+            ),
             "seconds": sum(row[mode]["seconds"] for row in measurements),
             "requests": sum(len(row[mode]["calls"]) for row in measurements),
         }
@@ -131,14 +142,16 @@ def main():
         "aggregation_priority": FORMAT_PRIORITY,
         "warmup": warmup,
         "oversized_control": negative_control,
-        "sample_size": SAMPLE_SIZE,
+        "sample_size": len(sample),
+        "labeled_count": len(labels),
         "totals": totals,
         "chunks_to_full_time_ratio": totals["chunks"]["seconds"] / totals["full"]["seconds"],
         "changed_ids": changed,
         "full_context_rejections": context_rejections,
         "measurements": measurements,
     }
-    output = Path("logs/work_format_benchmark.json")
+    filename = "work_format_benchmark_full.json" if args.all else "work_format_benchmark.json"
+    output = Path("logs") / filename
     output.parent.mkdir(exist_ok=True)
     output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(output)
