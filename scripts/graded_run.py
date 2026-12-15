@@ -1,4 +1,4 @@
-"""Один зачётный прогон и проверка возобновления чтения после SIGKILL."""
+import argparse
 import json
 import os
 import signal
@@ -89,6 +89,13 @@ def active_duration(received, committed):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Зачётный прогон и проверка рестарта")
+    parser.add_argument("--run-dir", type=Path, default=Path("logs/graded"),
+                        help="Новая папка для журналов и сводки (по умолчанию logs/graded)")
+    run_dir = parser.parse_args().run_dir
+    if run_dir.exists():
+        parser.error(f"Папка {run_dir} уже существует. Укажите новую через --run-dir")
+
     vacancies_topic = os.environ["KAFKA_VACANCIES_TOPIC"]
     answers_topic = os.environ["KAFKA_ANSWERS_TOPIC"]
     decision_group = os.environ["KAFKA_DECISION_GROUP"]
@@ -113,8 +120,7 @@ def main():
         if pending_ids(table_name, sent_ids)[0]:
             raise RuntimeError(f"Таблица {table_name} должна быть пустой перед первым зачётным прогоном")
 
-        run_dir = Path("logs") / ("graded_" + datetime.now().astimezone().strftime("%Y%m%d_%H%M%S"))
-        run_dir.mkdir()
+        run_dir.mkdir(parents=True)
         print(f"Зачётный прогон: {run_dir}", flush=True)
 
         def start(service, filename, *args):
