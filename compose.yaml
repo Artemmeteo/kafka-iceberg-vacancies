@@ -1,4 +1,18 @@
 services:
+  redis:
+    image: redis:8.10.3-alpine
+    profiles: ["analysis"]
+    ports:
+      - "127.0.0.1:16379:6379"
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    tmpfs:
+      - /data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 2s
+      retries: 10
+
   kafka:
     image: apache/kafka:4.2.0
     ports:
