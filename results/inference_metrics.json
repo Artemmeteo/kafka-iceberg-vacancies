@@ -1,0 +1,34 @@
+{
+  "4b": {
+    "model": "kev-gguf:4b-q4_K_M",
+    "weights": "sha256-a1c701789d16c3e558190d647f7ebc4c1083ff45deb5d1ddce7dded50beb946a",
+    "batch_sha256": "b358431ab61fd88a12511deb98e77cef71b2c3d1c3b48a5bfd10cd8d2c3a3f3e",
+    "reused": 0,
+    "measured": 300,
+    "total_seconds": 1321.729,
+    "comparison": {
+      "first_row": 151,
+      "last_row": 300,
+      "count": 150,
+      "seconds": 769.208,
+      "median_seconds": 4.313,
+      "vacancies_per_minute": 11.7
+    }
+  },
+  "08b": {
+    "model": "kev-gguf:0.8b-q8_0",
+    "weights": "sha256-27278f34eb3273bceea4c053dc50dd61a5161da21a718c4aacdf8fd5830771d0",
+    "batch_sha256": "b358431ab61fd88a12511deb98e77cef71b2c3d1c3b48a5bfd10cd8d2c3a3f3e",
+    "reused": 150,
+    "measured": 150,
+    "total_seconds": 122.695,
+    "comparison": {
+      "first_row": 151,
+      "last_row": 300,
+      "count": 150,
+      "seconds": 122.695,
+      "median_seconds": 0.789,
+      "vacancies_per_minute": 73.35
+    }
+  }
+}
