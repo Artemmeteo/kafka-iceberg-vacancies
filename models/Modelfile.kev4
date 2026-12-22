@@ -1,0 +1,2 @@
+FROM kev:4b-q4_K_M
+PARAMETER num_ctx 4096

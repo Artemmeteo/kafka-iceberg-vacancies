@@ -9,3 +9,14 @@ dependencies = [
     "jsonschema[format]>=4.25,<5",
     "pyiceberg[pyarrow,sql-sqlite]==0.10.0",
 ]
+
+[dependency-groups]
+analysis = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbconvert>=7.18.0",
+    "nbformat>=5.11.1",
+    "polars>=2.2.0",
+    "redis>=8.2.1",
+    "scikit-learn>=1.10.0",
+]

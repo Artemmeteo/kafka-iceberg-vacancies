@@ -1,0 +1,14 @@
+{
+  "model": "kev-gguf:0.8b-q8_0",
+  "weights": "sha256-27278f34eb3273bceea4c053dc50dd61a5161da21a718c4aacdf8fd5830771d0",
+  "version": "28b382e3d472c5688f45c73a65e1e3539eb87b28ad40ceb0c8689476005e946c",
+  "seed": 42,
+  "batch_sha256": "b358431ab61fd88a12511deb98e77cef71b2c3d1c3b48a5bfd10cd8d2c3a3f3e",
+  "seconds": {
+    "0": 93.798371,
+    "30": 70.478145,
+    "60": 40.788895,
+    "90": 10.169517
+  },
+  "redis": "8.10.3"
+}

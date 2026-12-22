@@ -7,3 +7,4 @@
 .cache/
 __pycache__/
 /data/vacancies.jsonl
+/data/vacancies_300.jsonl
