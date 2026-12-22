@@ -12,7 +12,7 @@ BATCH_SIZE = 150
 SOURCE_FIELDS = ("vacancy_id", "name", "description", "published_at")
 
 
-def select_vacancies(rows: list[dict]) -> list[dict]:
+def select_vacancies(rows: list[dict], size: int = BATCH_SIZE) -> list[dict]:
     vacancies = []
     for row in rows:
         vacancy_id = int(row["vacancy_id"])
@@ -27,35 +27,41 @@ def select_vacancies(rows: list[dict]) -> list[dict]:
     for vacancy in vacancies:
         first_by_description.setdefault(vacancy["description"], vacancy)
 
-    batch = list(first_by_description.values())[:BATCH_SIZE]
-    if len(batch) != BATCH_SIZE:
+    batch = list(first_by_description.values())[:size]
+    if len(batch) != size:
         raise ValueError(
-            f"После дедупликации осталось {len(batch)} вакансий из {BATCH_SIZE} необходимых"
+            f"После дедупликации осталось {len(batch)} вакансий из {size} необходимых"
         )
-    if len({vacancy["vacancy_id"] for vacancy in batch}) != BATCH_SIZE:
+    if len({vacancy["vacancy_id"] for vacancy in batch}) != size:
         raise ValueError("В отобранных вакансиях повторяется vacancy_id")
     return batch
 
 
-def write_batch(output_dir: Path, batch: list[dict], table_name: str, snapshot_id: int) -> None:
+def serialize_batch(batch: list[dict]) -> bytes:
     records = [
         {**vacancy, "published_at": vacancy["published_at"].isoformat()}
         for vacancy in batch
     ]
     jsonl = "".join(json.dumps(record, ensure_ascii=False) + "\n" for record in records)
-    payload = jsonl.encode("utf-8")
+    return jsonl.encode("utf-8")
+
+
+def write_batch(
+    output_dir: Path, batch: list[dict], table_name: str, snapshot_id: int, suffix: str = ""
+) -> None:
+    payload = serialize_batch(batch)
     manifest = {
         "table": table_name,
         "snapshot_id": snapshot_id,
-        "count": len(records),
+        "count": len(batch),
         "batch_sha256": sha256(payload).hexdigest(),
-        "vacancy_ids": [record["vacancy_id"] for record in records],
+        "vacancy_ids": [record["vacancy_id"] for record in batch],
     }
 
     output_dir.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output_dir) as temporary_dir:
-        batch_path = Path(temporary_dir) / "vacancies.jsonl"
-        manifest_path = Path(temporary_dir) / "vacancy_ids.json"
+        batch_path = Path(temporary_dir) / f"vacancies{suffix}.jsonl"
+        manifest_path = Path(temporary_dir) / f"vacancy_ids{suffix}.json"
         batch_path.write_bytes(payload)
         manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
         batch_path.replace(output_dir / batch_path.name)
